@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card Platformer - Projeto Phaser</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0; /* Remove margens padrão do navegador */
+        background-color: #1a1a1a; /* Define a cor do fundo da página fora do jogo */
+        display: flex; /* Alinha o conteúdo ao centro da tela */
+        justify-content: center;
+        align-items: center;
+        height: 100vh; /* Faz o corpo da página ocupar 100% da altura da janela */
+        overflow: hidden; /* Evita barras de rolagem */
+        font-family: Arial, sans-serif;
+      }
+
+      /* Container que receberá o canvas criado pelo Phaser */
+      #game-container {
+        box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5); /* Adiciona uma sombra para destacar o jogo */
+        border-radius: 4px; /* Arredonda as bordas do jogo */
+        overflow: hidden; /* Garante que nada desenhado ultrapasse a borda */
+      }
+    </style>
+  </head>
+  <body>
+    <div id="game-container"></div>
+
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
